@@ -2,8 +2,8 @@
 # ゲーム設定
 ゲーム名　    Pick&Pick<br>
 <br>
-ゲームサイズ　1280*720<br>
-背景サイズ　　16*9 <br>
+ゲームサイズ　1280X720<br>
+背景サイズ　　16X9 <br>
 <br>
 [ステージ内容](https://github.com/FoolFour/NeedlesRepository/wiki/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E5%86%85%E5%AE%B9)
 <br>
