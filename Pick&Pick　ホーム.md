@@ -7,8 +7,7 @@
 <br>
 [ステージ内容](https://github.com/FoolFour/NeedlesRepository/wiki/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E5%86%85%E5%AE%B9)
 <br>
-### 制作過程
-<br><br>
+
 
 # 製作期間
 1企画・プロトタイプ期 　 9月6日（水）　～10月13日（金） <br>
